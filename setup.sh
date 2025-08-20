@@ -402,7 +402,7 @@ EOF
 
 fi
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$TIDL_TOOLS_PATH:$SCRIPTDIR/tools/osrt_deps:$SCRIPTDIR/tools/osrt_deps/opencv_4.2.0_x86_u22/opencv/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$TIDL_TOOLS_PATH:$SCRIPTDIR/tools/osrt_deps:$SCRIPTDIR/tools/osrt_deps/opencv_4.2.0_x86_u22/opencv/:$SCRIPTDIR/tools/osrt_deps/onnx_1.15.0_x86_u22/
 
 cd $TIDL_TOOLS_PATH
 ln -s -r $SCRIPTDIR/tools/osrt_deps/ &> /dev/null
